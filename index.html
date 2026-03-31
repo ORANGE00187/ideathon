@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IDEATHON 2K26 - Spin to Win</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="clay-bg"></div>
+    
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header clay-text-panel">
+            <h3 class="subtitle">AZURA 2K26 | CMR College of Engineering & Technology</h3>
+            <h4 class="dept">Department of CSE</h4>
+            <h1 class="title">IDEATHON <span class="highlight">2K26</span></h1>
+            <p class="tagline">Bid. Innovate. Pitch.</p>
+        </header>
+
+        <div class="main-content">
+            <!-- Left Panel (Pricing & Details) -->
+            <div class="info-panel clay-panel">
+                <div class="panel-section">
+                    <h2>Registration Fees</h2>
+                    <ul class="pricing-list">
+                        <li class="clay-btn-flat">
+                            <span class="type">Solo</span>
+                            <span class="price">₹99</span>
+                        </li>
+                        <li class="clay-btn-flat">
+                            <span class="type">Duo</span>
+                            <span class="price">₹149</span>
+                        </li>
+                        <li class="clay-btn-flat">
+                            <span class="type">Trio</span>
+                            <span class="price">₹179</span>
+                        </li>
+                        <li class="clay-btn-flat">
+                            <span class="type">Squad <small>(5 ppl)</small></span>
+                            <span class="price">₹199</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="panel-section highlight-box clay-panel-inset">
+                    <h2>Highlight Panel</h2>
+                    <div class="highlight-details">
+                        <p>Prize Pool: <span class="accent-text">₹X,XXX</span></p>
+                        <p>Team Size: <span class="accent-text">1 - 5 Members</span></p>
+                        <p style="color: var(--accent-pink); font-weight: 800; margin-top: 1rem; font-size: 1.1rem;">Exciting price worth of 1000/-</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Panel (Spin Wheel) -->
+            <div class="wheel-panel clay-panel">
+                <div class="wheel-wrapper">
+                    <div class="wheel-pointer">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2L22 20L12 17L2 20L12 2Z"></path>
+                        </svg>
+                    </div>
+                    <div class="wheel-border clay-circle">
+                        <div class="wheel" id="wheel">
+                            <div class="segment" style="--i: 0; --color: #0055ff;"><span>5%</span></div>
+                            <div class="segment" style="--i: 1; --color: #718096;"><span style="font-size: 1.2rem; line-height: 1.2; padding-top: 5px;">₹1000<br><small style="font-size: 0.6em">WORTH</small></span></div>
+                            <div class="segment" style="--i: 2; --color: #0055ff;"><span>10%</span></div>
+                            <div class="segment" style="--i: 3; --color: #718096;"><span>70%</span></div>
+                            <div class="segment" style="--i: 4; --color: #ff3366;"><span>20%</span></div>
+                            <div class="segment" style="--i: 5; --color: #718096;"><span>50%</span></div>
+                            <div class="segment" style="--i: 6; --color: #ff3366;"><span>25%</span></div>
+                            <div class="segment" style="--i: 7; --color: #718096;"><span>90%</span></div>
+                        </div>
+                        <button class="spin-center-btn clay-btn" id="spinBtn">SPIN</button>
+                    </div>
+                </div>
+                <p class="wheel-instruction" id="wheelStatus">Spin the wheel to win a discount!</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Celebration Modal -->
+    <div class="modal-overlay" id="resultModal">
+        <div class="modal-content clay-panel" style="transform: scale(0.8); opacity: 0; transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);">
+            <h2 class="modal-title">Congratulations! 🎉</h2>
+            <div class="prize-display" id="prizeValue">10%</div>
+            <p class="modal-desc">You've unlocked a special discount on your registration.</p>
+            <div class="action-buttons">
+                <!-- User's provided Google Form Link -->
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSdxTlHjnx4X0vhth7quL7abRAV18Iqjw5sFr1305j9sy4vkfQ/viewform" target="_blank" class="primary-btn clay-btn" onclick="closeModal()">Claim Discount & Register</a>
+            </div>
+            <div class="contact-info">
+                <p>For Queries: P. Dinesh Gupta - 7093263243 | K. Abninethra - 7702213397</p>
+            </div>
+        </div>
+    </div>
+
+    <canvas id="confettiCanvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
